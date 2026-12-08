@@ -66,7 +66,7 @@ export interface ContactInfo {
 // ---------------------------------------------------------------------------
 
 export const profile = {
-  name: 'Kailash Chaudhary',
+  name: 'Kailash Choudhary',
   role: 'Cloud & DevOps Engineer',
   secondaryRoles: 'Python backend · AI/ML',
   tagline:

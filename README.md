@@ -1,10 +1,10 @@
-# Kailash Chaudhary — Portfolio
+# Kailash Choudhary — Portfolio
 
 [![CI](https://github.com/kailashji24/kailash-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/kailashji24/kailash-portfolio/actions/workflows/ci.yml)
 
 **Live:** https://kailash-portfolio-eight.vercel.app
 
-Single-page portfolio for **Kailash Chaudhary**, Cloud & DevOps engineer (B.E. Computer Science, 2025). A nautical theme (navy, gold, sunset hero, original line-art) wraps a recruiter-first layout: sticky navigation, project cards with verifiable outcomes, a timeline, certifications and a contact section with one-click email copy.
+Single-page portfolio for **Kailash Choudhary**, Cloud & DevOps engineer (B.E. Computer Science, 2025). A nautical theme (navy, gold, sunset hero, original line-art) wraps a recruiter-first layout: sticky navigation, project cards with verifiable outcomes, a timeline, certifications and a contact section with one-click email copy.
 
 ---
 
@@ -107,4 +107,4 @@ public/
 
 ## Contact
 
-**Kailash Chaudhary** · [kailash998955@gmail.com](mailto:kailash998955@gmail.com) · [GitHub](https://github.com/kailashji24) · [LinkedIn](https://linkedin.com/in/kailash-chaudhary24)
+**Kailash Choudhary** · [kailash998955@gmail.com](mailto:kailash998955@gmail.com) · [GitHub](https://github.com/kailashji24) · [LinkedIn](https://linkedin.com/in/kailash-chaudhary24)
